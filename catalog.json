@@ -1,1 +1,81 @@
-{"apps":[]}
+{
+  "apps": [
+    {
+      "id": "aam-saltman-must-die",
+      "name": "Aam Saltman Must Die",
+      "description": "AAM SALTMAN IS TAKING YOUR RAM!!!!!!!!!!!q!!!1!!!1!1!!2§!1!\n\nQUICKLY!\nYou need to dfend your pc and destroy him!!!!!\nNOOOOWWWWW!\n\n\nWhat are you waiting for? soon you wont have enough ram to move your mus?\nYES!\nRam sam aam sam ram malta man will také you\n\nQUICKLYYY INSTALLL!!!",
+      "category": "Games",
+      "repo": "unknown-566/variadex-apps",
+      "tag_prefix": "aam-saltman-must-die-v",
+      "exe": "Aam Saltman Must Die.exe",
+      "args": [],
+      "prerelease": false,
+      "author": {
+        "name": "kerevilo2",
+        "github": "https://github.com/kerevilo2",
+        "links": []
+      },
+      "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/fc3031b441bf6ae03eb8d5a8989370a2cfd4cd54/apps/aam-saltman-must-die/icon.png",
+      "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/fc3031b441bf6ae03eb8d5a8989370a2cfd4cd54/apps/aam-saltman-must-die/banner.png"
+    },
+    {
+      "id": "activitylarper",
+      "name": "Activity LARPer",
+      "description": "Show a game as running in Discord",
+      "repo": "unknown-566/variadex-apps",
+      "tag_prefix": "activitylarper-v",
+      "exe": "ActivityLARPer.exe",
+      "args": [],
+      "prerelease": false,
+      "author": {
+        "name": "unknown-566",
+        "github": "https://github.com/unknown-566",
+        "links": []
+      },
+      "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/fc3031b441bf6ae03eb8d5a8989370a2cfd4cd54/apps/activitylarper/icon.png",
+      "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/fc3031b441bf6ae03eb8d5a8989370a2cfd4cd54/apps/activitylarper/banner.png"
+    },
+    {
+      "id": "lanaudio",
+      "name": "LanAudio",
+      "description": "Send audio between PCs on your local network",
+      "category": "Tools",
+      "repo": "unknown-566/variadex-apps",
+      "tag_prefix": "lanaudio-v",
+      "exe": "LanAudio.exe",
+      "args": [],
+      "prerelease": false,
+      "author": {
+        "name": "unknown-566",
+        "github": "https://github.com/unknown-566",
+        "links": []
+      },
+      "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/fc3031b441bf6ae03eb8d5a8989370a2cfd4cd54/apps/lanaudio/icon.png",
+      "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/fc3031b441bf6ae03eb8d5a8989370a2cfd4cd54/apps/lanaudio/banner.png"
+    },
+    {
+      "id": "unktilz",
+      "name": "unktilz",
+      "description": "All the tools you keep searching for, run locally. Opens in your browser.",
+      "category": "Tools",
+      "repo": "unknown-566/variadex-apps",
+      "tag_prefix": "unktilz-v",
+      "exe": "node.exe",
+      "args": [
+        "node_modules/vite/bin/vite.js",
+        "preview",
+        "--port",
+        "5173",
+        "--open"
+      ],
+      "prerelease": false,
+      "author": {
+        "name": "unknown-566",
+        "github": "https://github.com/unknown-566",
+        "links": []
+      },
+      "icon": "https://raw.githubusercontent.com/unknown-566/variadex-apps/fc3031b441bf6ae03eb8d5a8989370a2cfd4cd54/apps/unktilz/icon.png",
+      "banner": "https://raw.githubusercontent.com/unknown-566/variadex-apps/fc3031b441bf6ae03eb8d5a8989370a2cfd4cd54/apps/unktilz/banner.png"
+    }
+  ]
+}
